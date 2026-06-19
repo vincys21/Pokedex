@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pokedex</title>
+    <style></style>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <header>
+    <div class="container text-center col-12">
+      <div class="row">
+        <img id="pokemonTitle" src="pokemonTitle.png" alt="PokemonTitle" />
+        <!-- <h1 class="m-4">Pokemon Dashboard</h1> -->
+        <div id="bottoniHead" class="controls row mb-4">
+          <div class="col-4">
+            <button
+              onclick="loadpokemon(0)"
+              type="button"
+              class="btn"
+              id="btnPrimaPag"
+            >
+              Prima pagina
+            </button>
+          </div>
+          <div class="col-4">
+            <button
+              onclick="loadpokemon(currentOffSet - paginaSize)"
+              type="button"
+              class="btn btn"
+              id="btn-precedente"
+            >
+              Precedente</button
+            ><!--mettere offset pagination -->
+          </div>
+          <div class="col-4">
+            <button
+              onclick="loadpokemon(currentOffSet + paginaSize)"
+              type="button"
+              class="btn btn"
+            >
+              Successiva
+            </button>
+            <img /><img
+              class="btn"
+              src="volume-up.svg"
+              alt="ImmagineVolume"
+              id="btnVol"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+  <body>
+    <div>
+      <!-- <div id="loading">Caricamento Pokemon...</div> -->
+      <table
+        class="table table-hover table-light text-center"
+        id="pokemonTable"
+      >
+        <thead class="">
+          <tr>
+            <th class="">Immagine</th>
+            <th>Nome</th>
+            <th>ID</th>
+            <th>Tipo</th>
+            <th>Altezza</th>
+            <th>Peso</th>
+          </tr>
+        </thead>
+        <tbody id="pokemonTableBody" class="align-middle"></tbody>
+        <tfoot id="pagination"></tfoot>
+      </table>
+
+      <div id="detailPanel"></div>
+
+<select id="pageSizeSelect">
+  <option value="10">10</option>
+  <option value="20" selected>20</option>
+  <option value="50">50</option>
+</select>
+
+      <nav aria-label="Page navigation example">
+        <ul class="pagination">
+          <li class="page-item">
+            <a class="page-link" href="#" aria-label="Previous">
+              <span aria-hidden="true">&laquo;</span>
+              <span class="sr-only">Previous</span>
+            </a>
+          </li>
+          <li class="page-item"><a class="page-link" id="btn1">1</a></li>
+          <li class="page-item"><a class="page-link" id="btn2">2</a></li>
+          <li class="page-item"><a class="page-link" id="btn3">3</a></li>
+          <li class="page-item">
+            <a class="page-link" aria-label="Next">
+              <span aria-hidden="true">&raquo;</span>
+              <span class="sr-only" id="btnNext">Next</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <div id="pagination">
+      <div
+        id="pageInfo"
+        class="col-12 text-center display:block bg-secondary text-white p-3"
+      ></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+    <style></style>
+  </body>
+</html>

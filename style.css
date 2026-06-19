@@ -1,0 +1,188 @@
+#pokemonTitle {
+  max-width: 300px;
+  max-height: 300px;
+  background-color: #98d8d8;
+  border-radius: 0 0 20px 20px;
+  margin-bottom: 10px;
+  padding: 10px 100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#btnVol{
+  background-color: white;
+  width: 40px;
+  margin-right: auto;
+  border-radius: 50%;
+  padding: 5px;
+  position: relative;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  padding: 0;
+  background-color: #c03028;
+  max-width: 2000px;
+}
+
+#bottoniHead button {
+  background-color: #000000 !important;
+  border-color: #000000;
+  color: white;
+}
+
+#pokemonTableBody {
+  cursor: pointer;
+  text-transform: capitalize;
+}
+
+#pokemonTable {
+  border-style: solid;
+  border-width: 50px;
+  border-color: #c03028 !important;
+  border-top: none;
+}
+
+th,
+td {
+  border: 1px solid white; /* Bordi sottili per le celle interne */
+  padding: 10px;
+}
+
+#detailPanel {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 370px;
+  height: 100%;
+  z-index: 2000;
+  background-color: rgb(255, 255, 255);
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.3);
+  transition: 0.5s;
+  text-transform: capitalize;
+}
+
+#tableDetails {
+  border: 2px solid;
+  background-color: #889c8268;
+  width: 99%;
+  margin: 3px;
+  border-color: white;
+}
+
+hr {
+  border: 3px solid;
+  border-color: #23a535;
+  width: 100%;
+  border-radius: 50px;
+}
+
+#detailPanel.active {
+  right: 0;
+}
+#detailPanel.active h2 {
+  text-align: center;
+  margin: 2px;
+}
+#detailPanel.active img {
+  height: 150px;
+  width: 150px;
+  margin: 20px 25%;
+}
+#detailPanel.active p {
+  text-align: center;
+  margin: 0%;
+}
+#detailPanel.active table {
+  margin-top: 20px;
+}
+
+.badge {
+  display: inline-block;
+  text-align: center;
+  /* width: 50px;
+  height: 20px; */
+  padding: 4px 10px;
+  margin: 2px;
+  border-radius: 12px;
+  text-transform: capitalize;
+}
+
+.grass {
+  background-color: green;
+  color: white;
+}
+
+.poison {
+  background-color: purple;
+  color: white;
+}
+.fire {
+  background-color: #f08030;
+  color: white;
+}
+.flying {
+  background-color: #81b9ef;
+  color: white;
+}
+.water {
+  background-color: #6890f0;
+  color: white;
+}
+.bug {
+  background-color: #a8b820;
+  color: white;
+}
+.normal {
+  background-color: #a8a878;
+  color: white;
+}
+.electric {
+  background-color: #f8d030;
+  color: white;
+}
+.ground {
+  background-color: #e0c068;
+  color: white;
+}
+.fairy {
+  background-color: #ee99ac;
+  color: white;
+}
+.fighting {
+  background-color: #c03028;
+  color: white;
+}
+.psychic {
+  background-color: #f85888;
+  color: white;
+}
+.rock {
+  background-color: #b8a038;
+  color: white;
+}
+.ghost {
+  background-color: #705898;
+  color: white;
+}
+.ice {
+  background-color: #98d8d8;
+  color: white;
+}
+.dragon {
+  background-color: #7038f8;
+  color: white;
+}
+.steel {
+  background-color: #3c7990;
+  color: white;
+}
+.dark {
+  background-color: #430f43;
+  color: white;
+}
+
